@@ -6,7 +6,6 @@
 //
 
 import SwiftUI
-import TempusKit
 import SwiftData
 
 @main

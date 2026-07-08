@@ -7,8 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		411548952D0C766E00812997 /* TempusKit in Frameworks */ = {isa = PBXBuildFile; productRef = 411548942D0C766E00812997 /* TempusKit */; };
-		480563F12D6D1F1700E95B14 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 480563F02D6D1F1600E95B14 /* StoreKit.framework */; };
 		48BE13BE2D73E2820077E573 /* Tempus-Softball.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 48BE13BD2D73E2820077E573 /* Tempus-Softball.storekit */; };
 /* End PBXBuildFile section */
 
@@ -31,8 +29,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				411548952D0C766E00812997 /* TempusKit in Frameworks */,
-				480563F12D6D1F1700E95B14 /* StoreKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -85,7 +81,6 @@
 			);
 			name = Softball;
 			packageProductDependencies = (
-				411548942D0C766E00812997 /* TempusKit */,
 			);
 			productName = Softball;
 			productReference = 414EDC0D2D03B1E300D30056 /* Softball.app */;
@@ -116,7 +111,6 @@
 			mainGroup = 414EDC042D03B1E200D30056;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				411548932D0C766E00812997 /* XCRemoteSwiftPackageReference "TempusKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 414EDC0E2D03B1E300D30056 /* Products */;
@@ -380,25 +374,6 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		411548932D0C766E00812997 /* XCRemoteSwiftPackageReference "TempusKit" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/lawndart0381/TempusKit";
-			requirement = {
-				branch = main;
-				kind = branch;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		411548942D0C766E00812997 /* TempusKit */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 411548932D0C766E00812997 /* XCRemoteSwiftPackageReference "TempusKit" */;
-			productName = TempusKit;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 414EDC052D03B1E200D30056 /* Project object */;
 }

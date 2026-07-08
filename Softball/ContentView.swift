@@ -6,7 +6,6 @@
 //
 
 import SwiftUI
-import TempusKit
 
 struct ContentView: View {
   @Environment(\.modelContext) var modelContext
